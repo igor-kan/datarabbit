@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Statistics and data science, made practical"
+description: "A playful publication that makes statistics and data science clear and practical. Each issue unpacks real-world problems and demystifies data."
+author: "Igor Kan"
+date: "2025-08-08"
+categories: ["Data Rabbit"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Data Rabbit** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://datarabbit.substack.com).
+:::
+
+## About Data Rabbit
+
+A playful publication that makes statistics and data science clear and practical. Each issue unpacks real-world problems and demystifies data.
+
+## Planned themes
+
+- Statistics
+- Data science
+- Real-world problems
+- Data literacy
+- Practical analysis
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-08

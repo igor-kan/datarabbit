@@ -1,0 +1,35 @@
+---
+title: "Data Rabbit"
+subtitle: "Statistics and data science, made practical"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Data Rabbit
+### Statistics and data science, made practical
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Data Rabbit](https://datarabbit.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A playful publication that makes statistics and data science clear and practical. Each issue unpacks real-world problems and demystifies data.
+
+## What you will find
+
+- Statistics
+- Data science
+- Real-world problems
+- Data literacy
+- Practical analysis
